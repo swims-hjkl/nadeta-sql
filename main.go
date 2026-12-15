@@ -22,10 +22,10 @@ import (
 	"os"
 	_ "time"
 
-	"github.com/swims/nadeta-sql/dbutil"
-	"github.com/swims/nadeta-sql/helpers"
-	"github.com/swims/nadeta-sql/migrations"
-	"github.com/swims/nadeta-sql/processors"
+	"github.com/swims-hjkl/nadeta-sql/dbutil"
+	"github.com/swims-hjkl/nadeta-sql/helpers"
+	"github.com/swims-hjkl/nadeta-sql/migrations"
+	"github.com/swims-hjkl/nadeta-sql/processors"
 	"github.com/swims/nadeta-sql/types"
 )
 

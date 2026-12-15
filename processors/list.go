@@ -3,7 +3,7 @@ package processors
 // sqlmigrate list
 
 import (
-	"github.com/swims/nadeta-sql/migrations"
+	"github.com/swims-hjkl/nadeta-sql/migrations"
 )
 
 func RunList(migrationStore *migrations.MigrationStore) error {

@@ -6,7 +6,7 @@ import (
 	"os"
 	"strings"
 
-	"github.com/swims/nadeta-sql/migrations"
+	"github.com/swims-hjkl/nadeta-sql/migrations"
 )
 
 func RunPurge(migrationStore *migrations.MigrationStore) error {

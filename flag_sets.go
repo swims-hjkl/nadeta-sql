@@ -3,7 +3,7 @@ package main
 import (
 	"flag"
 
-	"github.com/swims/nadeta-sql/types"
+	"github.com/swims-hjkl/nadeta-sql/types"
 )
 
 const FOLDER_NAME string = "nadeta-migration-files"

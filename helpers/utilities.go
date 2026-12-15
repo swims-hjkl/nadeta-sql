@@ -7,8 +7,8 @@ import (
 	"log"
 	"os"
 
-	"github.com/swims/nadeta-sql/constants"
-	"github.com/swims/nadeta-sql/types"
+	"github.com/swims-hjkl/nadeta-sql/constants"
+	"github.com/swims-hjkl/nadeta-sql/types"
 )
 
 var ErrConfigNotFound = errors.New("config not found")

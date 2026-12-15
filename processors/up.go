@@ -9,8 +9,8 @@ import (
 	"errors"
 	"fmt"
 
-	"github.com/swims/nadeta-sql/migrations"
-	"github.com/swims/nadeta-sql/types"
+	"github.com/swims-hjkl/nadeta-sql/migrations"
+	"github.com/swims-hjkl/nadeta-sql/types"
 )
 
 func RunUp(upFlagData *types.UpFlagData, migrationStore *migrations.MigrationStore) error {

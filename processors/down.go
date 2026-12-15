@@ -12,8 +12,8 @@ import (
 	"os"
 	"strings"
 
-	"github.com/swims/nadeta-sql/migrations"
-	"github.com/swims/nadeta-sql/types"
+	"github.com/swims-hjkl/nadeta-sql/migrations"
+	"github.com/swims-hjkl/nadeta-sql/types"
 )
 
 func RunDown(downFlagData *types.DownFlagData, migrationStore *migrations.MigrationStore) error {

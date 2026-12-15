@@ -6,10 +6,10 @@ import (
 	"os"
 	"path"
 
-	"github.com/swims/nadeta-sql/constants"
-	"github.com/swims/nadeta-sql/dbutil"
-	"github.com/swims/nadeta-sql/helpers"
-	"github.com/swims/nadeta-sql/types"
+	"github.com/swims-hjkl/nadeta-sql/constants"
+	"github.com/swims-hjkl/nadeta-sql/dbutil"
+	"github.com/swims-hjkl/nadeta-sql/helpers"
+	"github.com/swims-hjkl/nadeta-sql/types"
 )
 
 func RunInit(initFlagData *types.InitFlagData) error {

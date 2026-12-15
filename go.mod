@@ -1,4 +1,4 @@
-module github.com/swims/nadeta-sql
+module github.com/swims-hjkl/nadeta-sql
 
 go 1.24.3
 
