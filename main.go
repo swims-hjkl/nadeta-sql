@@ -26,7 +26,7 @@ import (
 	"github.com/swims-hjkl/nadeta-sql/helpers"
 	"github.com/swims-hjkl/nadeta-sql/migrations"
 	"github.com/swims-hjkl/nadeta-sql/processors"
-	"github.com/swims/nadeta-sql/types"
+	"github.com/swims-hjkl/nadeta-sql/types"
 )
 
 var VERSION string
